@@ -8,5 +8,9 @@
 
 Official documentation for Forms & Html for The Laravel Framework can be found at the [LaravelCollective](https://laravelcollective.com/docs) website.
 
-## Replacement
-If you're looking to replace this package due to it's retirement we recommend using [Shift](https://laravelshift.com/convert-laravelcollective-html-to-spatie-laravel-html)
+## Compatibility
+
+| Requirement | Supported versions |
+| ----------- | ------------------ |
+| Laravel     | 6.x – 13.x         |
+| PHP         | 7.2.5 – 8.5        |
