@@ -9,12 +9,8 @@
     },
     "authors": [
         {
-            "name": "Adam Engebretson",
-            "email": "adam@laravelcollective.com"
-        },
-        {
-            "name": "Taylor Otwell",
-            "email": "taylorotwell@gmail.com"
+            "name": "Sunder S",
+            "email": "sunder@sinch.com"
         }
     ],
     "require": {
